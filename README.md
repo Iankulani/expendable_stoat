@@ -105,6 +105,6 @@ python expendable_stoat.py
 ```bash
 ```
 
-# Star History
+# 🌠 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/expendable_stoat&type=Date)](https://star-history.com/#Iankulani/expendable_stoat&Date)
